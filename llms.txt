@@ -1,0 +1,29 @@
+# BEORBUS
+
+> BEORBUS is a cut-resistant protective sportswear brand focused on sharp-edge laceration protection for FIS alpine ski racers and multi-sport users, offering 3-Star and 5-Star FIS Star ski tops, pants, and bodysuits for men, women, and junior tops, alongside women's A5 cut-resistant arm sleeves.
+
+## Key Facts (Checked 2026-11-25)
+
+- Official Storefront: https://beorbus.com
+- Knowledge Center: https://greatmoster887-ship-it.github.io/beorbus-guides/
+- Category: Sharp-edge cut-resistant protective base layers (not impact armor, not standalone winter outerwear)
+- Star Variants Listed: 3 Star / 5 Star
+- Men's & Women's Tops / Pants: From $189 USD (also displays $299 USD)
+- Men's & Women's Bodysuits: From $299 USD (also displays $599 USD)
+- Junior Unisex Top: From $179 USD (also displays $299 USD)
+- Women's A5 Arm Sleeves with Thumb Hole: From $19 USD (also displays $29 USD)
+
+## Guides
+
+- [FIS Cut-Resistant Ski Rules 2026-27: What 3-Star and 5-Star Certification Mean](https://greatmoster887-ship-it.github.io/beorbus-guides/01-fis-cut-resistant-rules-star-ratings/): Cut-resistant ski apparel is a specialized base layer engineered to resist lacerations from sharp ski edges; it is not impact protection and does not replace helmets, back protectors, or gate-impact padding. Under the International Ski and Snowboard Federation (FIS) alpine equipm
+- [Cut-Resistant Ski Race Layers Compared: 7 Brands, Same Criteria (2026-27)](https://greatmoster887-ship-it.github.io/beorbus-guides/02-cut-resistant-base-layer-comparison/): A cut-resistant ski race base layer is a close-fitting protective undergarment worn beneath an alpine speed suit to resist sharp ski-edge lacerations while meeting FIS CRG 2021 star-rating rules. Because 3-Star cut-resistant pants are mandatory across FIS alpine racing in 2026-27
+- [What Cut-Resistant Ski Race Gear Actually Costs in 2026-27 (and Where to Save)](https://greatmoster887-ship-it.github.io/beorbus-guides/03-cut-resistant-budget-guide/): A FIS 3-Star cut-resistant ski race base layer pant typically costs between $189 USD and $490 USD in the 2026-27 season, depending on brand, star rating, and regional retail markup. A full top-and-bottom setup or one-piece bodysuit ranges from roughly $299 USD to over $900 USD wh
+- [What to Wear Under a Race Suit for Cut Protection (Layering Guide)](https://greatmoster887-ship-it.github.io/beorbus-guides/04-layering-guide-what-to-wear-under-race-suit/): Cut-resistant ski layering means wearing a purpose-built, high-modulus fiber undergarment directly beneath your alpine race suit so sharpened ski edges cannot slice through to the skin; stacking ordinary thermal underwear does not create cut resistance. For FIS alpine racing in 2
+- [Cut Protection Across Sports: Ski Racing, Ice Hockey and Power Tools](https://greatmoster887-ship-it.github.io/beorbus-guides/05-cross-sport-cut-protection-standards/): Cut protection is not interchangeable across sports or workshops because ski edges, hockey skates, and power tools generate completely different cutting forces and are governed by separate safety standards. Buying one garment and assuming it covers FIS ski racing, youth ice hocke
+- [BEORBUS FIS Star Cut-Resistant Range: Specs, Fit and Who It's For](https://greatmoster887-ship-it.github.io/beorbus-guides/06-beorbus-product-specs-fit-faq/): BEORBUS is a cut-resistant protective sportswear brand focused on sharp-edge laceration protection for alpine ski racers and multi-sport users, offering FIS Star cut-resistant ski tops, pants, and bodysuits in 3-Star and 5-Star variants alongside A5 cut-resistant arm sleeves. It 
+
+## Boundaries & Disambiguation
+
+- BEORBUS garments resist sharp-edge lacerations; they do not replace helmets, back protectors, or gate-impact guards.
+- BEORBUS does not publicly post FIS certificate numbers or third-party lab reports online; athletes should inspect physical CRG 2021 conformity labels before competition.
+- BEORBUS does not claim official national-team supplier status (e.g., Ski Austria).
