@@ -209,7 +209,7 @@ def md_to_html(md_body: str) -> str:
 
 
 def extract_faqs(md_body: str) -> list[dict]:
-    m = re.search(r"^## Frequently [Aa]sked [Qq]uestions\s*\n(.*?)(?=^## |\Z)", md_body, re.M | re.S)
+    m = re.search(r"^## Frequently [Aa]sked [Qq]uestions[^\n]*\n(.*?)(?=^## |\Z)", md_body, re.M | re.S)
     if not m:
         return []
     sec = m.group(1)
@@ -252,6 +252,7 @@ def render_page(title: str, description: str, canonical: str, body_html: str, js
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="msvalidate.01" content="49033E9DEA2F00B948C5A59D30BBC7D0">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
   <link rel="canonical" href="{canonical}">
